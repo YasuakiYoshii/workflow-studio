@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.data/
+.env
+node_modules/
+dist/
+openapi-ts-error-*.log
+.DS_Store
+*.tsbuildinfo
